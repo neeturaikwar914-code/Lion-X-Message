@@ -1,0 +1,63 @@
+/* --- CSS Variables & Reset --- */
+:root {
+  --wa-green: #25D366;
+  --wa-dark-green: #008069;
+  --bg-color: #ffffff;
+  --gray-bg: #f0f2f5;
+  --text-primary: #111b21;
+  --text-secondary: #667781;
+  --chip-active: #d9fdd3;
+  --draft-green: #1fa855;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+
+body { background-color: var(--bg-color); height: 100vh; display: flex; flex-direction: column; overflow: hidden; }
+
+/* --- Header --- */
+.header { display: flex; justify-content: space-between; align-items: center; padding: 12px 16px; }
+.logo { color: var(--wa-green); font-size: 22px; font-weight: 600; letter-spacing: -0.5px; }
+.header-icons { display: flex; gap: 20px; color: var(--text-primary); }
+
+/* --- Search Bar --- */
+.search-container { padding: 4px 16px 12px 16px; }
+.search-box { background-color: var(--gray-bg); display: flex; align-items: center; padding: 8px 16px; border-radius: 24px; gap: 12px; }
+.search-icon { color: var(--text-secondary); font-size: 20px; }
+.search-box input { border: none; background: transparent; width: 100%; font-size: 15px; color: var(--text-primary); outline: none; }
+
+/* --- Filter Chips --- */
+.filter-scroll { display: flex; gap: 8px; padding: 0 16px 12px 16px; overflow-x: auto; scrollbar-width: none; }
+.filter-scroll::-webkit-scrollbar { display: none; }
+.chip { background-color: var(--gray-bg); color: var(--text-secondary); padding: 6px 16px; border-radius: 20px; font-size: 14px; font-weight: 500; display: flex; align-items: center; gap: 4px; white-space: nowrap; cursor: pointer; }
+.chip.active { background-color: var(--chip-active); color: var(--wa-dark-green); }
+.plus-chip { padding: 6px 12px; font-size: 18px; }
+
+/* --- Chat List --- */
+.chat-list { flex: 1; overflow-y: auto; }
+.chat-item { display: flex; align-items: center; padding: 0 16px; cursor: pointer; }
+.chat-item:active { background-color: var(--gray-bg); }
+.archived { padding: 16px; gap: 24px; color: var(--text-primary); font-weight: 500; }
+.archive-icon { color: var(--text-secondary); }
+
+.avatar { width: 50px; height: 50px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
+.text-avatar { display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; font-style: italic; font-size: 14px; }
+.vivo-bg { background-color: #3b5998; }
+
+.chat-details { flex: 1; margin-left: 14px; padding: 12px 0; display: flex; flex-direction: column; justify-content: center; }
+.border-bottom { border-bottom: 1px solid var(--gray-bg); }
+.chat-header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 2px; }
+.contact-name { font-size: 16px; font-weight: 500; color: var(--text-primary); }
+.time { font-size: 12px; color: var(--text-secondary); }
+.last-message { font-size: 14px; color: var(--text-secondary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 260px; }
+.draft-text { color: var(--draft-green); font-weight: 500; }
+
+/* --- Floating Action Button --- */
+.fab { position: fixed; bottom: 85px; right: 16px; width: 50px; height: 50px; background-color: var(--wa-green); border-radius: 16px; border: none; color: white; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 10px rgba(0,0,0,0.2); cursor: pointer; }
+
+/* --- Bottom Navigation --- */
+.bottom-nav { border-top: 1px solid var(--gray-bg); background: var(--bg-color); display: flex; justify-content: space-between; padding: 8px 12px; padding-bottom: max(8px, env(safe-area-inset-bottom)); }
+.nav-item { display: flex; flex-direction: column; align-items: center; flex: 1; color: var(--text-secondary); font-size: 12px; font-weight: 500; gap: 4px; cursor: pointer; }
+.nav-item.active { color: var(--text-primary); font-weight: 600; }
+.nav-icon-wrapper { position: relative; padding: 4px 16px; border-radius: 16px; transition: 0.2s; }
+.nav-item.active .nav-icon-wrapper { background-color: var(--chip-active); }
+.nav-badge { position: absolute; top: 0; right: 4px; background-color: var(--wa-green); color: white; font-size: 10px; padding: 2px 5px; border-radius: 10px; border: 2px solid var(--bg-color); }

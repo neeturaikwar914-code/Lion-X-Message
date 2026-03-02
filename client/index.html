@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lion X Message</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+</head>
+<body>
+
+  <header class="header">
+    <h1 class="logo">WhatsApp</h1>
+    <div class="header-icons">
+      <span class="material-icons-outlined">qr_code_scanner</span>
+      <span class="material-icons-outlined">photo_camera</span>
+      <span class="material-icons-outlined">more_vert</span>
+    </div>
+  </header>
+
+  <div class="search-container">
+    <div class="search-box">
+      <span class="material-icons-outlined search-icon">search</span>
+      <input type="text" id="searchInput" placeholder="Ask Meta AI or Search">
+    </div>
+  </div>
+
+  <div class="filter-scroll">
+    <div class="chip active">All</div>
+    <div class="chip">Unread <span class="badge">12</span></div>
+    <div class="chip">Favorites</div>
+    <div class="chip">Groups</div>
+    <div class="chip plus-chip">+</div>
+  </div>
+
+  <main class="chat-list" id="chatList">
+    <div class="chat-item archived">
+      <span class="material-icons-outlined archive-icon">archive</span>
+      <span class="archived-text">Archived</span>
+    </div>
+
+    <div class="chat-item">
+      <img src="assets/images/lionx-logo.png" alt="Profile" class="avatar" onerror="this.src='https://via.placeholder.com/50'">
+      <div class="chat-details border-bottom">
+        <div class="chat-header">
+          <h3 class="contact-name">Neha Didi Ji</h3>
+          <span class="time">6:39 PM</span>
+        </div>
+        <p class="last-message"><span class="draft-text">Draft:</span> Bbc</p>
+      </div>
+    </div>
+
+    <div class="chat-item">
+      <div class="avatar text-avatar vivo-bg">vivo</div>
+      <div class="chat-details border-bottom">
+        <div class="chat-header">
+          <h3 class="contact-name">VIVOIN</h3>
+          <span class="time">2/25/26</span>
+        </div>
+        <p class="last-message">120638 is your verification code. For y...</p>
+      </div>
+    </div>
+  </main>
+
+  <button class="fab">
+    <span class="material-icons-outlined">add_comment</span>
+  </button>
+
+  <nav class="bottom-nav">
+    <div class="nav-item active">
+      <div class="nav-icon-wrapper">
+        <span class="material-icons-outlined">chat</span>
+        <span class="nav-badge">12</span>
+      </div>
+      <span>Chats</span>
+    </div>
+    <div class="nav-item">
+      <span class="material-icons-outlined">update</span>
+      <span>Updates</span>
+    </div>
+    <div class="nav-item">
+      <span class="material-icons-outlined">groups</span>
+      <span>Communities</span>
+    </div>
+    <div class="nav-item">
+      <span class="material-icons-outlined">call</span>
+      <span>Calls</span>
+    </div>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
